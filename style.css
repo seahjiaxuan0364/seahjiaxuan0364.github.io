@@ -1055,3 +1055,34 @@ footer p {
         border-radius: 12px;
     }
 }
+
+/* Education inside Professional Profile */
+
+.profile-education-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 15px;
+}
+
+.education-item {
+    border-left: 3px solid #e89bb9;
+    padding-left: 12px;
+}
+
+.education-item strong {
+    color: #7655c9;
+    font-size: 13px;
+}
+
+.education-item p {
+    color: #59447e;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 3px 0;
+}
+
+.education-item span {
+    color: #82788f;
+    font-size: 12px;
+}
