@@ -974,3 +974,23 @@ footer p {
     }
 
 }
+
+.project-evidence {
+    max-width: 900px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.project-evidence img {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(100,70,150,0.12);
+}
+
+.image-caption {
+    margin-top: 10px;
+    color: #82788f;
+    font-size: 14px;
+    font-style: italic;
+}
