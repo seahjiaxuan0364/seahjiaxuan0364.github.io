@@ -1,39 +1,318 @@
-<section class="artifact-section">
-    <div class="section-heading">
-        <span class="section-label">PROJECT OVERVIEW</span>
-        <h2>From Car Data to Race Strategy</h2>
-        <p>Formula 1 Case Study</p>
-    </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <div class="project-evidence">
-        <img src="../image/photocardata.jpg"
-             alt="From Car Data to Race Strategy - Formula 1 Case Study">
+    <title>Data Engineering Lifecycle | E-Portfolio</title>
 
-        <p class="image-caption">
-            Figure 1: Project cover page – From Car Data to Race Strategy.
-        </p>
-    </div>
+    <!-- Link to the main CSS file -->
+    <link rel="stylesheet" href="../style.css">
 
-    <div class="reflection-box">
-        <h3>About This Project</h3>
-        <p>
-            This project explores how data engineering is applied in
-            Formula 1 racing. Formula 1 cars generate large amounts of
-            data during a race. This data can provide useful information
-            about the car's performance and racing conditions.
-        </p>
+    <style>
+        /* Video Section */
+        .video-container {
+            position: relative;
+            width: 100%;
+            max-width: 850px;
+            margin: 30px auto;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            border-radius: 18px;
+            background: #eee7ff;
+            box-shadow: 0 10px 30px rgba(100,70,150,0.12);
+        }
 
-        <p>
-            By collecting and analysing car data, teams can gain real-time
-            insights and make better decisions about race strategies.
-            This demonstrates how data can be transformed into meaningful
-            information to support decision-making.
-        </p>
+        .video-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
 
-        <p>
-            Through this case study, I learned that data engineering is
-            not only about collecting and storing data, but also about
-            processing data and making it useful for real-world applications.
-        </p>
-    </div>
-</section>
+        /* Project Cover Image */
+        .project-evidence {
+            max-width: 450px;
+            margin: 30px auto;
+            text-align: center;
+        }
+
+        .project-evidence img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(100,70,150,0.12);
+        }
+
+        .image-caption {
+            margin-top: 10px;
+            color: #82788f;
+            font-size: 13px;
+            font-style: italic;
+        }
+
+        /* Video Link */
+        .video-link {
+            text-align: center;
+            margin: 25px auto 40px;
+        }
+
+        .video-link a {
+            display: inline-block;
+            padding: 13px 28px;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #b69ae8, #e8a5c4);
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .video-link a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(150,100,180,0.2);
+        }
+
+        /* Content Layout */
+        .content-text {
+            line-height: 1.8;
+            color: #625b70;
+        }
+
+        .back-home {
+            display: block;
+            text-align: center;
+            margin: 40px auto;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .project-evidence {
+                max-width: 100%;
+            }
+
+            .video-container {
+                border-radius: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <section class="artifact-hero">
+        <div class="artifact-hero-content">
+            <span class="section-label">SELECTED WORK / ARTIFACTS</span>
+
+            <h1>Data Engineering Lifecycle</h1>
+
+            <p>
+                From Car Data to Race Strategy:
+                A Formula 1 Case Study
+            </p>
+        </div>
+    </section>
+
+
+    <main>
+
+        <!-- Video Presentation -->
+        <section class="artifact-section">
+
+            <div class="section-heading">
+                <span class="section-label">VIDEO PRESENTATION</span>
+
+                <h2>Our Project Video</h2>
+
+                <p>
+                    Discover how data engineering supports
+                    Formula 1 racing strategies.
+                </p>
+            </div>
+
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/sKSmwrLoU8Y"
+                    title="Data Engineering Lifecycle - Formula 1 Case Study"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="video-link">
+                <a href="https://youtu.be/sKSmwrLoU8Y"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ▶ Watch on YouTube
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- Project Overview -->
+        <section class="artifact-section">
+
+            <div class="section-heading">
+                <span class="section-label">PROJECT OVERVIEW</span>
+
+                <h2>From Car Data to Race Strategy</h2>
+
+                <p>Formula 1 Case Study</p>
+            </div>
+
+            <div class="project-evidence">
+
+                <img
+                    src="../image/photocardata.jpg"
+                    alt="From Car Data to Race Strategy - Formula 1 Case Study">
+
+                <p class="image-caption">
+                    Figure 1: Project cover page – From Car Data to Race Strategy.
+                </p>
+
+            </div>
+
+            <div class="reflection-box">
+
+                <h3>About This Project</h3>
+
+                <div class="content-text">
+
+                    <p>
+                        This project explores how data engineering is applied
+                        in Formula 1 racing. Formula 1 cars generate large
+                        amounts of data during a race. This data provides
+                        useful information about the car's performance
+                        and racing conditions.
+                    </p>
+
+                    <p>
+                        By collecting and analysing car data, teams can gain
+                        real-time insights and make better decisions about
+                        race strategies. This demonstrates how data can be
+                        transformed into meaningful information to support
+                        decision-making.
+                    </p>
+
+                    <p>
+                        Through this case study, I learned that data
+                        engineering is not only about collecting and storing
+                        data, but also about processing data and making it
+                        useful for real-world applications.
+                    </p>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Key Learning Outcomes -->
+        <section class="artifact-section">
+
+            <div class="section-heading">
+                <span class="section-label">WHAT I LEARNED</span>
+
+                <h2>Key Learning Outcomes</h2>
+            </div>
+
+            <div class="learning-grid">
+
+                <div class="learning-card">
+                    <h3>Data Collection</h3>
+
+                    <p>
+                        Understanding the importance of collecting
+                        relevant data from different sources.
+                    </p>
+                </div>
+
+                <div class="learning-card">
+                    <h3>Data Processing</h3>
+
+                    <p>
+                        Learning how raw data can be processed
+                        and transformed into useful information.
+                    </p>
+                </div>
+
+                <div class="learning-card">
+                    <h3>Data Analysis</h3>
+
+                    <p>
+                        Understanding how analysing data can help
+                        identify patterns and provide useful insights.
+                    </p>
+                </div>
+
+                <div class="learning-card">
+                    <h3>Decision-Making</h3>
+
+                    <p>
+                        Learning how data-driven insights can support
+                        better decisions and strategies.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Personal Reflection -->
+        <section class="artifact-section">
+
+            <div class="section-heading">
+                <span class="section-label">PERSONAL REFLECTION</span>
+
+                <h2>My Learning Experience</h2>
+            </div>
+
+            <div class="reflection-box">
+
+                <div class="content-text">
+
+                    <p>
+                        Through this project, I gained a better understanding
+                        of how data engineering can be applied in real-world
+                        situations. Before this, I mainly viewed data
+                        engineering as collecting and storing data.
+                        However, this case study helped me understand
+                        that data can also be processed and analysed
+                        to support important decisions.
+                    </p>
+
+                    <p>
+                        I also learned the importance of teamwork,
+                        communication and sharing ideas when completing
+                        a group project. Working with my group members
+                        allowed me to understand different perspectives
+                        and improve my knowledge of the topic.
+                    </p>
+
+                    <p>
+                        In the future, I hope to improve my technical
+                        knowledge and practical skills in data engineering
+                        so that I can apply what I have learned to
+                        more real-world problems.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Back to Homepage -->
+        <a href="../index.html" class="back-home">
+            ← Back to Homepage
+        </a>
+
+    </main>
+
+</body>
+</html>
