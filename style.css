@@ -755,3 +755,222 @@ footer p {
     }
 
 }
+
+/* =================================
+   ARTIFACT DETAIL PAGE
+================================= */
+
+.artifact-hero {
+    min-height: 55vh;
+    background: linear-gradient(
+        135deg,
+        #eee7ff,
+        #ffeaf3,
+        #e7f2ff
+    );
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+}
+
+.artifact-hero-content {
+    max-width: 750px;
+}
+
+.artifact-hero h1 {
+    font-size: 48px;
+    color: #59447e;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.artifact-hero h1 span {
+    color: #9877db;
+}
+
+.artifact-hero-content p {
+    color: #82788f;
+    margin-bottom: 25px;
+}
+
+.artifact-section {
+    padding: 75px 10%;
+}
+
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.event-card {
+    background: #f0eaff;
+    padding: 25px;
+    border-radius: 18px;
+}
+
+.event-card:nth-child(2) {
+    background: #ffedf3;
+}
+
+.event-card:nth-child(3) {
+    background: #eaf4ff;
+}
+
+.event-card:nth-child(4) {
+    background: #fff5df;
+}
+
+.event-card h3 {
+    color: #7655c9;
+    margin-bottom: 10px;
+}
+
+.event-card p {
+    color: #716881;
+    font-size: 14px;
+}
+
+.poster-section {
+    background: #f7f2ff;
+    text-align: center;
+}
+
+.poster-image {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    margin: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(100,70,150,0.12);
+}
+
+.evidence-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.evidence-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(100,70,150,0.07);
+}
+
+.evidence-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.evidence-card h3 {
+    padding: 15px 18px 5px;
+    color: #7655c9;
+}
+
+.evidence-card p {
+    padding: 0 18px 20px;
+    color: #82788f;
+    font-size: 13px;
+}
+
+.learning-section {
+    background: #f4efff;
+}
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.learning-card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+}
+
+.learning-card h3 {
+    color: #7655c9;
+    margin-bottom: 12px;
+}
+
+.learning-card p {
+    color: #82788f;
+}
+
+.reflection-box,
+.connection-box,
+.improvement-box {
+    max-width: 900px;
+    margin: auto;
+    padding: 35px;
+    background: #fff0f5;
+    border-radius: 20px;
+    border-left: 6px solid #e99bb8;
+}
+
+.reflection-box p,
+.connection-box p {
+    color: #716881;
+    margin-bottom: 18px;
+}
+
+.connection-box {
+    background: #eaf4ff;
+    border-left-color: #83aee7;
+}
+
+.improvement-box {
+    background: #eaf7ef;
+    border-left-color: #82c49b;
+}
+
+.improvement-box ul {
+    padding-left: 22px;
+}
+
+.improvement-box li {
+    color: #716881;
+    margin-bottom: 12px;
+}
+
+.back-home {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.back-home:hover {
+    color: #f4a9c7;
+}
+
+@media (max-width: 768px) {
+
+    .artifact-hero h1 {
+        font-size: 35px;
+    }
+
+    .event-grid,
+    .evidence-grid,
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .artifact-section {
+        padding: 55px 8%;
+    }
+
+    .evidence-card img {
+        height: auto;
+        max-height: 400px;
+        object-fit: contain;
+        background: #f7f2ff;
+    }
+
+}
