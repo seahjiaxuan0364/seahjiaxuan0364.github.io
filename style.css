@@ -1086,10 +1086,13 @@ footer p {
     text-decoration: none;
 }
 
+.source-box h3 a {
+    color: #7655c9;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    cursor: pointer;
+}
+
 .source-box h3 a:hover {
     color: #e18aaa;
-}
-.education-item span {
-    color: #82788f;
-    font-size: 12px;
 }
