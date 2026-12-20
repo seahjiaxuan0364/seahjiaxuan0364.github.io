@@ -1096,3 +1096,33 @@ footer p {
 .source-box h3 a:hover {
     color: #e18aaa;
 }
+/* References Button */
+
+.reference-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+    padding: 12px 24px;
+
+    background: linear-gradient(135deg, #9271dc, #b18ae9);
+    color: white !important;
+
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+
+    box-shadow: 0 5px 15px rgba(140,100,210,0.25);
+    transition: all 0.3s ease;
+}
+
+.reference-button:hover {
+    background: linear-gradient(135deg, #e18aaa, #f1a9c5);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(225,138,170,0.3);
+}
+
+.reference-button span {
+    font-size: 18px;
+}
